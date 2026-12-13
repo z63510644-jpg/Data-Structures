@@ -1,0 +1,9 @@
+# Hospital ER & Triage Flow Simulator - the professor's sample input (section 6.3)
+# N_Resus N_Acute N_FastTrack N_Nurses N_Physicians EscalationThreshold BreakInterval BreakDuration M
+2 4 3 2 4 15 5 3 6
+A 1 101 3 ACUTE 30 12
+A 2 102 1 RESUS 999 20
+A 4 103 4 FAST 20 8
+D 7 101 5
+A 10 104 2 ACUTE 45 15
+L 25 103
